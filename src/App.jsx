@@ -77,7 +77,7 @@ export default function App() {
         <section className="visit" id="visit"><div><span className="eyebrow">COME HUNGRY, LEAVE HAPPY</span><h2>Your table<br/>is <em>waiting.</em></h2></div><div className="visit-details"><p><MapPin size={18}/> Add your restaurant address here</p><p><Clock size={18}/> Every day · 11:00 AM – 10:00 PM</p><a href="mailto:hello@slicehouse.example">Get in touch <ArrowRight size={16}/></a></div></section>
       </main>
 
-      <footer><a className="brand footer-brand" href="#"><span className="brand-mark"><Pizza size={21}/></span><span>slice<span className="brand-accent">house</span><small>FRESH • HOT • HANDMADE</small></span></a><p>Good food. Good people. Good times.</p><span>© {new Date().getFullYear()} Slice House</span></footer>
+      <footer><a className="brand footer-brand" href="#"><span className="brand-mark"><Pizza size={21}/></span><span>slice<span className="brand-accent">house</span><small>FRESH • HOT • HANDMADE</small></span></a><p>Good food. Good people. Good times.</p><span>© {new Date().getFullYear()} Slice House</span><a href="https://pizza-menu-samimt1s-projects.vercel.app" target="_blank" rel="noreferrer">Visit live website <ArrowRight size={14}/></a></footer>
 
       {notice && <div className="toast" role="status">{notice}</div>}
       {cartOpen && <div className="overlay" onMouseDown={(event) => event.target === event.currentTarget && setCartOpen(false)}><aside className="cart-panel"><div className="cart-header"><div><span className="eyebrow">YOUR ORDER</span><h2>Your bag <em>({count})</em></h2></div><button className="icon-button" onClick={() => setCartOpen(false)} aria-label="Close bag"><X/></button></div>
