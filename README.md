@@ -2,6 +2,10 @@
 
 A responsive pizza menu and ordering UI built with React and Vite.
 
+## Live demo
+
+**Production website:** [https://pizza-menu-samimt1s-projects.vercel.app](https://pizza-menu-samimt1s-projects.vercel.app)
+
 ## Features
 
 - Responsive landing page and pizza menu
@@ -48,7 +52,9 @@ The production-ready files are generated in the `dist` directory.
 
 ## Deployment
 
-Deploy to Vercel or Netlify with build command `npm run build` and output directory `dist`.
+This project is deployed on [Vercel](https://pizza-menu-samimt1s-projects.vercel.app). Vercel is connected to the GitHub `main` branch and can automatically deploy new commits.
+
+For a manual deployment, use build command `npm run build` and output directory `dist`.
 
 ## Important
 
